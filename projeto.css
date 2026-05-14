@@ -1,0 +1,41 @@
+body {
+
+background-color: rgb(255, 255, 226);
+
+}
+
+
+.box {
+border: 5px solid #fff7ae; 
+padding: 20px;         
+margin: 10px;         
+background-color: #fefff6;
+width: 500px;
+
+}
+
+main {
+box-shadow: cyan;
+gap: 10px;    
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+
+
+}
+
+.conteudo {
+
+text-align: center;
+
+
+}
+
+h1 {
+
+color: rgb(73, 73, 73);
+
+
+
+}
