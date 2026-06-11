@@ -1,13 +1,13 @@
 body {
 
-  background-color:  #656595
+  background-color:  #656595;
 
 
 }
 
 
 .box  {
-border: 5px solid #d0d4d4; 
+border: 3px solid #d0d4d4; 
 padding: 20px;         
 margin: 10px;         
 background-image: url('image.png');

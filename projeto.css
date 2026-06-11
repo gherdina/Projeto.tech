@@ -1,13 +1,13 @@
 body {
 
-  background-color: rgb(42, 42, 42);
+  background-color: #656595;
 
 
 }
 
 
 .box  {
-border: 5px solid #aebbbb; 
+border: 3px  solid #aebbbb; 
 padding: 20px;         
 margin: 10px;         
 background-image: url('image.png');
@@ -78,7 +78,7 @@ width: 200px;
 
 border: 5px solid #aebbbb;
 
-padding: 12px;
+padding: 5px;
 
 
 }
@@ -87,7 +87,7 @@ h2 {
 
 color: #aebbbb;
 
-font-size: 25px;
+font-size: 20px;
 
 }
 
@@ -101,7 +101,7 @@ color: rgb(116, 116, 116);
 
 .butt {
 
-margin-top: 80px;
+margin-top: 8px;
 
 
 }
@@ -113,6 +113,23 @@ padding: 20px;
 margin: 10px;         
 width: 1000px;
 min-height: 10vh;
+
+
+}
+
+.box5{
+
+border: 2px dashed #aebbbb; 
+padding: 20px;         
+margin: 10px;         
+background-size: cover;
+background-position: center;
+width: 1550px;
+min-height: 80vh;
+display: flex;
+align-items: center;
+flex-direction: column;
+
 
 
 }
