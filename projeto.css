@@ -1,6 +1,8 @@
+
+
 body {
 
-  background-color: #656595;
+  background-color: rgb(42,42,42);
 
 
 }
@@ -44,9 +46,12 @@ text-align: center;
 
 color: rgb(255, 255, 255);
 
-
-
 }
+
+
+
+
+
 
 
 .box2 {
@@ -69,6 +74,7 @@ p {
 
 color: #aebbbb;
 font-size: 25px;
+font-family: cursive;
 
 }
 
@@ -88,7 +94,7 @@ h2 {
 color: #aebbbb;
 
 font-size: 20px;
-
+font-family: cursive;
 }
 
 button:hover {
