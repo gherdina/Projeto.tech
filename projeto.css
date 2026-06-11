@@ -1,6 +1,6 @@
 body {
 
-  background-color: rgb(186, 203, 221);
+  background-color: rgb(42, 42, 42);
 
 
 }
@@ -14,7 +14,7 @@ background-image: url('image.png');
 background-size: cover;
 background-position: center;
 background-repeat: no-repeat;
-width: 1800px;
+width: 1650px;
 min-height: 90vh;
 flex-direction: column;
 align-items: center;
@@ -51,22 +51,24 @@ color: rgb(255, 255, 255);
 
 .box2 {
 
-border: 5px solid #aebbbb; 
+
 padding: 20px;         
 margin: 10px;         
-background-size: cover;
-background-position: center;
+background-size: 100% 100%;
+background-position: center center;
 background-repeat: no-repeat;
 width: 500px;
 min-height: 10vh;
-
+background-image: url(image\ copy.png);
+image-rendering: pixelated;
+image-rendering: crisp-edges;
 
 }
 
 p {
 
 color: #aebbbb;
-font-size: 40px;
+font-size: 25px;
 
 }
 
@@ -75,6 +77,9 @@ button  {
 width: 200px;
 
 border: 5px solid #aebbbb;
+
+padding: 12px;
+
 
 }
 
@@ -94,3 +99,20 @@ h2:hover {
 color: rgb(116, 116, 116);
 }
 
+.butt {
+
+margin-top: 80px;
+
+
+}
+
+.box3 {
+
+
+padding: 20px;         
+margin: 10px;         
+width: 1000px;
+min-height: 10vh;
+
+
+}
