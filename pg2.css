@@ -1,3 +1,10 @@
+* {
+
+overflow: hidden;
+
+}
+
+
 body {
 
   background-color:  rgb(42,42,42);
@@ -67,7 +74,7 @@ font-size: 20px;
 
 .conteudo2 ul a{
 
-color: rgb(220, 218, 255);
+color: rgb(213, 209, 231);
 text-decoration: none;
 font-family: cursive;
 font-weight: bold;
